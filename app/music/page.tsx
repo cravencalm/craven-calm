@@ -66,6 +66,8 @@ export default function MusicPage() {
   const psychillProducts = getByCategory('psychill');
   const chillwaveProducts = getByCategory('chillwave');
   const slushwaveProducts = getByCategory('slushwave');
+  const fiftiesProducts = getByCategory('50s');
+  const countryProducts = getByCategory('country');
 
   const otherProducts = products.filter(p => {
     const cats = (p.category || "").split(",").map((c: string) => c.trim());
@@ -80,7 +82,9 @@ export default function MusicPage() {
            !cats.includes('lo-fi') &&
            !cats.includes('psychill') &&
            !cats.includes('chillwave') &&
-           !cats.includes('slushwave');
+           !cats.includes('slushwave') &&
+           !cats.includes('50s') &&
+           !cats.includes('country');
   });
 
   return (
@@ -258,6 +262,34 @@ export default function MusicPage() {
             products={slushwaveProducts} 
             loading={loading} 
             emptyMessage="The dreamy, liquid slushwave soundscapes... no releases yet." 
+          />
+        </div>
+
+        {/* 50's Section */}
+        <div style={{ marginTop: "3rem" }}>
+          <div className="section-divider">
+            <span className="ornament left">&#10086;</span>
+            <h2>50&apos;s</h2>
+            <span className="ornament right">&#10086;</span>
+          </div>
+          <ProductGallery 
+            products={fiftiesProducts} 
+            loading={loading} 
+            emptyMessage="The jukebox is warming up... no releases yet." 
+          />
+        </div>
+
+        {/* Country Section */}
+        <div style={{ marginTop: "3rem" }}>
+          <div className="section-divider">
+            <span className="ornament left">&#10086;</span>
+            <h2>Country</h2>
+            <span className="ornament right">&#10086;</span>
+          </div>
+          <ProductGallery 
+            products={countryProducts} 
+            loading={loading} 
+            emptyMessage="Down the dusty road... no releases yet." 
           />
         </div>
 

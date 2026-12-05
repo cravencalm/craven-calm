@@ -165,6 +165,12 @@ export default function Navbar() {
             <Link href="/music/slushwave" onClick={closeMenu}>
               Slushwave
             </Link>
+            <Link href="/music/50s" onClick={closeMenu}>
+              50&apos;s
+            </Link>
+            <Link href="/music/country" onClick={closeMenu}>
+              Country
+            </Link>
             <Link href="/music" onClick={closeMenu}>
               All Releases
             </Link>
