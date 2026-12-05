@@ -68,6 +68,7 @@ export default function MusicPage() {
   const slushwaveProducts = getByCategory('slushwave');
   const fiftiesProducts = getByCategory('50s');
   const countryProducts = getByCategory('country');
+  const holidayProducts = getByCategory('holiday');
 
   const otherProducts = products.filter(p => {
     const cats = (p.category || "").split(",").map((c: string) => c.trim());
@@ -84,7 +85,8 @@ export default function MusicPage() {
            !cats.includes('chillwave') &&
            !cats.includes('slushwave') &&
            !cats.includes('50s') &&
-           !cats.includes('country');
+           !cats.includes('country') &&
+           !cats.includes('holiday');
   });
 
   return (
@@ -290,6 +292,20 @@ export default function MusicPage() {
             products={countryProducts} 
             loading={loading} 
             emptyMessage="Down the dusty road... no releases yet." 
+          />
+        </div>
+
+        {/* Holiday Section */}
+        <div style={{ marginTop: "3rem" }}>
+          <div className="section-divider">
+            <span className="ornament left">&#10086;</span>
+            <h2>Holiday</h2>
+            <span className="ornament right">&#10086;</span>
+          </div>
+          <ProductGallery 
+            products={holidayProducts} 
+            loading={loading} 
+            emptyMessage="The hearth is being lit... no releases yet." 
           />
         </div>
 

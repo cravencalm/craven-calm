@@ -171,6 +171,9 @@ export default function Navbar() {
             <Link href="/music/country" onClick={closeMenu}>
               Country
             </Link>
+            <Link href="/music/holiday" onClick={closeMenu}>
+              Holiday
+            </Link>
             <Link href="/music" onClick={closeMenu}>
               All Releases
             </Link>

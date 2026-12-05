@@ -131,6 +131,7 @@ export default function AdminDashboard() {
     { id: "slushwave", label: "Slushwave", group: "Music Releases" },
     { id: "50s", label: "50's", group: "Music Releases" },
     { id: "country", label: "Country", group: "Music Releases" },
+    { id: "holiday", label: "Holiday", group: "Music Releases" },
     { id: "wall-art", label: "Wall-Art", group: "Artwork" },
     { id: "mobile-wallpaper", label: "Mobile Wallpapers", group: "Artwork" },
     { id: "limited-print", label: "Limited Print", group: "Artwork" },
